@@ -33,14 +33,12 @@ Currently contributing is currently closed as the development continues. For sug
 
 ## TODO
 Last Updated on 11/05/2026 (DD/MM/YYYY)
-<ul>
-    <li>Enhance authentication, logic, UI, and user interface</li>
-    <li>Fix user & admin changing email</li>
-    <li>Add messaging and friends feature</li>
-    <li>Add profile pictures and banners</li>
-    <li>Add quizzes and calenders/datas</li>
-    <li>Multi-lingual feature</li>
-</ul>
+Enhance authentication, logic, UI, and user interface
+[ ] Fix user & admin changing email
+[ ] Add messaging and friends feature
+[ ] Add profile pictures and banners
+[ ] Add quizzes and calenders/datas
+[ ] Multi-lingual feature
 
 ## License
 This project is licensed under the [MIT License](LICENSE)
