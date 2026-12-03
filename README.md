@@ -1,44 +1,43 @@
 <h1 align="center">SoLMS</h1>
 <h5 align="center">Supreme Organized Learning Management System</h5>
+
 <p align="center">
   <a href="https://saweria.co/souyandev">
-    <img alt="Static Badge" src="https://img.shields.io/badge/Support%20Me-Saweria.co-orange?labelColor=black&link=https%3A%2F%2Fsaweria.co%2Fsouyandev"">
+    <img alt="Support Me on Saweria.co" src="https://img.shields.io/badge/Support%20Me-Saweria.co-orange?labelColor=black">
   </a>
-
   <a href="https://discord.gg/EZ4XBunzYg">
-     <img alt="Static Badge" src="https://img.shields.io/badge/Discord-Server-blue?labelColor=black"">
+    <img alt="Discord Server" src="https://img.shields.io/badge/Discord-Server-blue?labelColor=black">
   </a>
 </p>
 
 <hr>
 
-<p align="center">SoLMS is a custom LMS (Learning Management System) produced and programmed alone by <a href="https://github.com/SanityGuy" target="_blank" aria-label="hidden">SouyanDev</a> with Laravel Blade & Fortlify for a reusable & reliable program made for schools & libraries.</p>
-
-</br>
-</br>
+<p align="center">
+  <strong>SoLMS</strong> is a reusable Learning Management System built solo by <a href="https://github.com/SanityGuy" target="_blank">SouyanDev</a> using Laravel, Blade, and Fortify for schools and libraries.
+</p>
 
 ## Stack & Libraries
-This project uses the following:
-- Laravel
-- Blade
-- Fortlify
-- TailwindCSS
-- Vite
-- SQLite
-- PHP
+
+- **Framework & Backend:** Laravel, PHP
+- **Authentication & Views:** Fortify, Blade
+- **Frontend & Build:** Tailwind CSS, Vite
+- **Database:** SQLite
 
 ## Contributing
 
-Currently contributing is currently closed as the development continues. For suggestions you can join my [Discord Server](https://discord.gg/EZ4XBunzYg) and head over to the suggestions discuss channel.
+Contributions are currently closed while core development is underway. If you have ideas or feedback, join the [Discord Server](https://discord.gg/EZ4XBunzYg) and share them in the suggestions discussion channel.
 
-## TODO
-Last Updated on 11/05/2026 (DD/MM/YYYY)
-Enhance authentication, logic, UI, and user interface
-[ ] Fix user & admin changing email
-[ ] Add messaging and friends feature
-[ ] Add profile pictures and banners
-[ ] Add quizzes and calenders/datas
-[ ] Multi-lingual feature
+## Roadmap (TODO)
+
+*Last updated: 11/05/2026 (DD/MM/YYYY)*
+
+- [ ] Enhance authentication flow, core logic, and user interface
+- [ ] Fix user and admin email update handling
+- [ ] Add messaging and friends features
+- [ ] Add profile pictures and banners
+- [ ] Add quizzes, calendars, and scheduling data
+- [ ] Add multi-lingual support
 
 ## License
-This project is licensed under the [MIT License](LICENSE)
+
+This project is licensed under the [MIT License](LICENSE).
